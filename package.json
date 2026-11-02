@@ -1,0 +1,28 @@
+{
+  "name": "community-swap-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "邻里换 · 社区闲置物品智能交换平台（高级软件工程项目实践）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/db/seed.js --reset",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:integration": "node --test \"tests/integration/*.test.js\"",
+    "coverage": "node --test --experimental-test-coverage \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "docx": "^9.0.3",
+    "mermaid": "^11.4.1",
+    "puppeteer-core": "^23.11.1"
+  }
+}
