@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="800" viewBox="0 0 1300 800" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a9a93" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f7d5b" />
+    </marker>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#8a9a93" stroke-width="1.6" />
+    </marker>
+    <marker id="openArrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#2f7d5b" stroke-width="1.6" />
+    </marker>
+    <marker id="triangle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" stroke="#8a9a93" stroke-width="1" />
+    </marker>
+    <marker id="diamondFilled" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0,6 L6,0 L12,6 L6,12 z" fill="#1f2d28" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <rect x="400" y="60" width="560" height="620" rx="14" fill="#fbfdfc" stroke="#8a9a93" stroke-width="1.4" />
+<text x="680" y="92" font-size="15" font-weight="700" fill="#1f2d28" text-anchor="middle" opacity="1">社区闲置物品智能交换平台（业务边界）</text>
+<line x1="620" y1="594" x2="710" y2="606" stroke="#8a9a93" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#openArrow)" />
+  <text x="665" y="596" font-size="11" fill="#5b6a64" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+
+  <ellipse cx="520" cy="150" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="520" y="146.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">实名认证</text>
+<text x="520" y="162.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">加入社区</text>
+
+  <ellipse cx="520" cy="240" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="520" y="244.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">发布闲置物品</text>
+
+  <ellipse cx="520" cy="330" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="520" y="326.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">智能撮合</text>
+<text x="520" y="342.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">换物对象</text>
+
+  <ellipse cx="520" cy="420" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="520" y="424.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">发起交换意向</text>
+
+  <ellipse cx="520" cy="510" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="520" y="506.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">约定交接</text>
+<text x="520" y="522.6800000000001" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">时间地点</text>
+
+  <ellipse cx="520" cy="600" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="520" y="596.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">确认交割</text>
+<text x="520" y="612.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">与互评</text>
+
+  <ellipse cx="810" cy="240" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="810" y="244.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">运营数据分析</text>
+
+  <ellipse cx="810" cy="330" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="810" y="326.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">内容治理与</text>
+<text x="810" y="342.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">举报处理</text>
+
+  <ellipse cx="810" cy="600" rx="100" ry="34" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="810" y="596.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">信用分与</text>
+<text x="810" y="612.68" font-size="13" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">口碑累积</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="150" cy="400" r="7" fill="#fff" />
+    <path d="M150 407 v14" />
+    <path d="M139 413 h22" />
+    <path d="M150 421 l-9 12" />
+    <path d="M150 421 l9 12" />
+  </g>
+  <text x="150" y="448" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">居民（邻居）</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="1170" cy="330" r="7" fill="#fff" />
+    <path d="M1170 337 v14" />
+    <path d="M1159 343 h22" />
+    <path d="M1170 351 l-9 12" />
+    <path d="M1170 351 l9 12" />
+  </g>
+  <text x="1170" y="378" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">社区管理员</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="1170" cy="200" r="7" fill="#fff" />
+    <path d="M1170 207 v14" />
+    <path d="M1159 213 h22" />
+    <path d="M1170 221 l-9 12" />
+    <path d="M1170 221 l9 12" />
+  </g>
+  <text x="1170" y="248" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">平台运营</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="150" cy="90" r="7" fill="#fff" />
+    <path d="M150 97 v14" />
+    <path d="M139 103 h22" />
+    <path d="M150 111 l-9 12" />
+    <path d="M150 111 l9 12" />
+  </g>
+  <text x="150" y="138" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">实名认证服务</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="150" cy="700" r="7" fill="#fff" />
+    <path d="M150 707 v14" />
+    <path d="M139 713 h22" />
+    <path d="M150 721 l-9 12" />
+    <path d="M150 721 l9 12" />
+  </g>
+  <text x="150" y="748" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">地图位置服务</text>
+<line x1="168" y1="408" x2="370" y2="408" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="150" x2="370" y2="600" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="150" x2="420" y2="150" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="240" x2="420" y2="240" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="330" x2="420" y2="330" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="420" x2="420" y2="420" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="510" x2="420" y2="510" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="370" y1="600" x2="420" y2="600" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="1136.0043756196765" y1="337.6258333478287" x2="909.7641686639662" y2="332.3336647640694" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="1136.0695820916806" y1="209.4905654183223" x2="906.4156618915399" y2="230.97865151892023" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="183.82821977948214" y1="100.33825974015078" x2="428.28325021680575" y2="136.45093469111902" stroke="#8a9a93" stroke-width="1.15" stroke-dasharray="6 4"  />
+<line x1="178.9038407612537" y1="696.29076190979" x2="489.8154140582798" y2="362.4141292215063" stroke="#8a9a93" stroke-width="1.15" stroke-dasharray="6 4"  />
+<line x1="181.9452085939928" y1="700.155820165879" x2="468.2710215422737" y2="539.097550382471" stroke="#8a9a93" stroke-width="1.15" stroke-dasharray="6 4"  />
+<text x="30" y="772" font-size="12" font-weight="400" fill="#5b6a64" text-anchor="start" opacity="1">说明：实线为参与关系，虚线为对外部能力的依赖；&lt;&lt;include&gt;&gt; 表示被包含的必要子流程。</text>
+</svg>
