@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="920" viewBox="0 0 1420 920" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a9a93" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f7d5b" />
+    </marker>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#8a9a93" stroke-width="1.6" />
+    </marker>
+    <marker id="openArrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#2f7d5b" stroke-width="1.6" />
+    </marker>
+    <marker id="triangle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" stroke="#8a9a93" stroke-width="1" />
+    </marker>
+    <marker id="diamondFilled" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0,6 L6,0 L12,6 L6,12 z" fill="#1f2d28" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <rect x="300" y="60" width="560" height="780" rx="14" fill="#fbfdfc" stroke="#8a9a93" stroke-width="1.4" />
+<text x="580" y="92" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="middle" opacity="1">居民端</text>
+<rect x="920" y="60" width="320" height="360" rx="14" fill="#fbf9f4" stroke="#8a9a93" stroke-width="1.4" />
+<text x="1080" y="92" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="middle" opacity="1">运营管理端</text>
+<line x1="525" y1="350" x2="618" y2="350" stroke="#8a9a93" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#openArrow)" />
+  <text x="571.5" y="342" font-size="11" fill="#5b6a64" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+<line x1="525" y1="446" x2="618" y2="454" stroke="#8a9a93" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#openArrow)" />
+  <text x="571.5" y="442" font-size="11" fill="#5b6a64" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+<line x1="522" y1="464" x2="618" y2="520" stroke="#8a9a93" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#openArrow)" />
+  <text x="570" y="496" font-size="11" fill="#5b6a64" text-anchor="middle">&lt;&lt;extend&gt;&gt;</text>
+<line x1="522" y1="558" x2="618" y2="644" stroke="#8a9a93" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#openArrow)" />
+  <text x="570" y="607" font-size="11" fill="#5b6a64" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+
+  <ellipse cx="430" cy="150" rx="92" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="154.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">注册 / 登录</text>
+
+  <ellipse cx="430" cy="250" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="254.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">浏览与搜索</text>
+
+  <ellipse cx="430" cy="350" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="354.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">发布闲置</text>
+
+  <ellipse cx="430" cy="450" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="454.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">智能匹配</text>
+
+  <ellipse cx="430" cy="550" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="554.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">处理交换单</text>
+
+  <ellipse cx="430" cy="650" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="654.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">站内消息</text>
+
+  <ellipse cx="430" cy="750" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="430" y="754.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">收藏与举报</text>
+
+  <ellipse cx="700" cy="350" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="700" y="354.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">智能打标</text>
+
+  <ellipse cx="700" cy="450" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="700" y="454.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">双向匹配</text>
+
+  <ellipse cx="700" cy="530" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="700" y="534.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">三方交换环</text>
+
+  <ellipse cx="700" cy="650" rx="84" ry="32" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="700" y="654.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">信用与评价</text>
+
+  <ellipse cx="1080" cy="150" rx="86" ry="30" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="1080" y="154.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">内容审核</text>
+
+  <ellipse cx="1080" cy="245" rx="86" ry="30" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="1080" y="249.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">举报处理</text>
+
+  <ellipse cx="1080" cy="340" rx="86" ry="30" fill="#fff" stroke="#8a9a93" stroke-width="1.4" />
+  <text x="1080" y="344.5" font-size="12.5" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">运营看板</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="160" cy="430" r="7" fill="#fff" />
+    <path d="M160 437 v14" />
+    <path d="M149 443 h22" />
+    <path d="M160 451 l-9 12" />
+    <path d="M160 451 l9 12" />
+  </g>
+  <text x="160" y="478" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">居民</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="1300" cy="200" r="7" fill="#fff" />
+    <path d="M1300 207 v14" />
+    <path d="M1289 213 h22" />
+    <path d="M1300 221 l-9 12" />
+    <path d="M1300 221 l9 12" />
+  </g>
+  <text x="1300" y="248" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">社区管理员</text>
+
+  <g stroke="#2f7d5b" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="1300" cy="380" r="7" fill="#fff" />
+    <path d="M1300 387 v14" />
+    <path d="M1289 393 h22" />
+    <path d="M1300 401 l-9 12" />
+    <path d="M1300 401 l9 12" />
+  </g>
+  <text x="1300" y="428" font-size="13" font-weight="600" fill="#1f2d28" text-anchor="middle" opacity="1">平台运营</text>
+<line x1="178" y1="438" x2="330" y2="438" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="150" x2="330" y2="750" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="150" x2="346" y2="150" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="250" x2="346" y2="250" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="350" x2="346" y2="350" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="450" x2="346" y2="450" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="550" x2="346" y2="550" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="650" x2="346" y2="650" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="330" y1="750" x2="346" y2="750" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="1266.6213757781788" y1="203.58435542145727" x2="1146.3999147355296" y2="169.06532205277585" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="1266.2618346381958" y1="210.88273325934037" x2="1156.141633917454" y2="231.05326507452574" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="1266.4334484207634" y1="384.301017446518" x2="1151.0763887118635" y2="356.88943890182895" stroke="#8a9a93" stroke-width="1.15"   />
+<line x1="1268.9410677106998" y1="378.7553103100498" x2="1118.0130983629927" y2="271.9102627025146" stroke="#8a9a93" stroke-width="1.15"   />
+<text x="340" y="888" font-size="12" font-weight="400" fill="#5b6a64" text-anchor="start" opacity="1">说明：居民通过"发布闲置"触发智能打标，通过"智能匹配"获得双向匹配与三方交换环建议；运营角色负责内容审核、举报处理与数据看板。</text>
+</svg>
