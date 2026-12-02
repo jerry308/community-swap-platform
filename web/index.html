@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="邻里换 — 社区闲置物品智能交换平台，用 AI 匹配让闲置找到新主人" />
+  <title>邻里换 · 社区闲置物品智能交换平台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f7d5b'/%3E%3Cpath d='M18 26h20l-5-6 5-1 10 9-10 9-5-1 5-6H18z' fill='%23fff'/%3E%3Cpath d='M46 38H26l5 6-5 1-10-9 10-9 5 1-5 6h20z' fill='%23c7f2d9'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container bar-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="30" height="30">
+            <rect width="48" height="48" rx="12" fill="currentColor" />
+            <path d="M13 19h15l-4-5 4-1 8 7-8 7-4-1 4-5H13z" fill="#fff" />
+            <path d="M35 29H20l4 5-4 1-8-7 8-7 4 1-4 5h15z" fill="#c7f2d9" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>邻里换</strong>
+          <small>社区闲置智能交换</small>
+        </span>
+      </a>
+
+      <form class="search-box" id="global-search" autocomplete="off">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="global-q" type="search" placeholder="试试：用山地车换一个台灯" aria-label="搜索闲置物品" />
+        <button type="submit" class="search-btn" aria-label="搜索">搜索</button>
+      </form>
+
+      <nav class="nav-links">
+        <a href="#/" data-nav="home">发现</a>
+        <a href="#/publish" data-nav="publish">发布闲置</a>
+        <a href="#/exchanges" data-nav="exchanges">我的交换</a>
+        <a href="#/messages" data-nav="messages">消息<i class="dot" id="msg-dot" hidden></i></a>
+        <a href="#/admin" data-nav="admin" data-admin hidden>运营台</a>
+      </nav>
+
+      <div class="user-area" id="user-area"></div>
+    </div>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>邻里换</strong> · 社区闲置物品智能交换平台
+        <p class="muted">《高级软件工程》项目实践 · 第 10 题 · 2026</p>
+      </div>
+      <div class="footer-links">
+        <span>技术支持：Node.js 24 · Express 5 · SQLite · 原生 ES Modules</span>
+        <span class="muted">演示账号 taixin / 123456 · 管理员 admin / 123456</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="tabbar" id="tabbar">
+    <a href="#/" data-nav="home"><span>🏠</span>发现</a>
+    <a href="#/publish" data-nav="publish"><span>➕</span>发布</a>
+    <a href="#/exchanges" data-nav="exchanges"><span>🔄</span>交换</a>
+    <a href="#/messages" data-nav="messages"><span>💬</span>消息</a>
+    <a href="#/me" data-nav="me"><span>👤</span>我的</a>
+  </nav>
+
+  <div class="toast-host" id="toast-host" aria-live="polite"></div>
+  <div class="modal-host" id="modal-host"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
