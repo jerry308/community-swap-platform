@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a9a93" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f7d5b" />
+    </marker>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#8a9a93" stroke-width="1.6" />
+    </marker>
+    <marker id="openArrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#2f7d5b" stroke-width="1.6" />
+    </marker>
+    <marker id="triangle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" stroke="#8a9a93" stroke-width="1" />
+    </marker>
+    <marker id="diamondFilled" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0,6 L6,0 L12,6 L6,12 z" fill="#1f2d28" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <text x="295" y="28" font-size="13" font-weight="700" fill="#1f2d28" text-anchor="middle" opacity="1">（a）核心模块 AI 生成代码占比（%）</text><line x1="50" y1="376" x2="568" y2="376" stroke="#e8eeeb" />
+      <text x="42" y="380" font-size="10" fill="#5b6a64" text-anchor="end">0</text><line x1="50" y1="293" x2="568" y2="293" stroke="#e8eeeb" />
+      <text x="42" y="297" font-size="10" fill="#5b6a64" text-anchor="end">25</text><line x1="50" y1="210" x2="568" y2="210" stroke="#e8eeeb" />
+      <text x="42" y="214" font-size="10" fill="#5b6a64" text-anchor="end">50</text><line x1="50" y1="127" x2="568" y2="127" stroke="#e8eeeb" />
+      <text x="42" y="131" font-size="10" fill="#5b6a64" text-anchor="end">75</text><line x1="50" y1="44" x2="568" y2="44" stroke="#e8eeeb" />
+      <text x="42" y="48" font-size="10" fill="#5b6a64" text-anchor="end">100</text><rect x="78.8" y="103.75999999999999" width="46" height="272.24" rx="4" fill="#2563eb" />
+      <text x="101.8" y="97.75999999999999" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">82%</text>
+      <text x="101.8" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">后端路由</text><rect x="182.39999999999998" y="193.39999999999998" width="46" height="182.60000000000002" rx="4" fill="#2563eb" />
+      <text x="205.39999999999998" y="187.39999999999998" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">55%</text>
+      <text x="205.39999999999998" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">领域算法</text><rect x="286" y="117.03999999999996" width="46" height="258.96000000000004" rx="4" fill="#2563eb" />
+      <text x="309" y="111.03999999999996" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">78%</text>
+      <text x="309" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">前端视图</text><rect x="389.59999999999997" y="93.80000000000001" width="46" height="282.2" rx="4" fill="#2563eb" />
+      <text x="412.59999999999997" y="87.80000000000001" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">85%</text>
+      <text x="412.59999999999997" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">测试用例</text><rect x="493.2" y="243.2" width="46" height="132.8" rx="4" fill="#2563eb" />
+      <text x="516.2" y="237.2" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">40%</text>
+      <text x="516.2" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">图表文档</text>
+<text x="885" y="28" font-size="13" font-weight="700" fill="#1f2d28" text-anchor="middle" opacity="1">（b）提示词轮次分布（功能数）</text><line x1="640" y1="376" x2="1158" y2="376" stroke="#e8eeeb" />
+      <text x="632" y="380" font-size="10" fill="#5b6a64" text-anchor="end">0</text><line x1="640" y1="293" x2="1158" y2="293" stroke="#e8eeeb" />
+      <text x="632" y="297" font-size="10" fill="#5b6a64" text-anchor="end">2</text><line x1="640" y1="210" x2="1158" y2="210" stroke="#e8eeeb" />
+      <text x="632" y="214" font-size="10" fill="#5b6a64" text-anchor="end">5</text><line x1="640" y1="127" x2="1158" y2="127" stroke="#e8eeeb" />
+      <text x="632" y="131" font-size="10" fill="#5b6a64" text-anchor="end">7</text><line x1="640" y1="44" x2="1158" y2="44" stroke="#e8eeeb" />
+      <text x="632" y="48" font-size="10" fill="#5b6a64" text-anchor="end">9</text><rect x="681.75" y="44" width="46" height="332" rx="4" fill="#8b5cf6" />
+      <text x="704.75" y="38" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">9</text>
+      <text x="704.75" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">1 轮</text><rect x="811.25" y="117.77777777777777" width="46" height="258.22222222222223" rx="4" fill="#8b5cf6" />
+      <text x="834.25" y="111.77777777777777" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">7</text>
+      <text x="834.25" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">2 轮</text><rect x="940.75" y="191.55555555555554" width="46" height="184.44444444444446" rx="4" fill="#8b5cf6" />
+      <text x="963.75" y="185.55555555555554" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">5</text>
+      <text x="963.75" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">3 轮</text><rect x="1070.25" y="265.33333333333337" width="46" height="110.66666666666666" rx="4" fill="#8b5cf6" />
+      <text x="1093.25" y="259.33333333333337" font-size="11" font-weight="700" fill="#1f2d28" text-anchor="middle">3</text>
+      <text x="1093.25" y="394" font-size="12" fill="#5b6a64" text-anchor="middle">4 轮</text>
+
+    <rect x="620" y="421" width="12" height="12" rx="3" fill="#8b5cf6" />
+    <text x="638" y="431" font-size="11" font-weight="400" fill="#5b6a64" text-anchor="start" opacity="1">功能个数</text>
+  
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="790" viewBox="0 0 1300 790" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a9a93" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f7d5b" />
+    </marker>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#8a9a93" stroke-width="1.6" />
+    </marker>
+    <marker id="openArrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#2f7d5b" stroke-width="1.6" />
+    </marker>
+    <marker id="triangle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" stroke="#8a9a93" stroke-width="1" />
+    </marker>
+    <marker id="diamondFilled" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0,6 L6,0 L12,6 L6,12 z" fill="#1f2d28" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <rect x="40" y="40" width="1220" height="118" rx="12" fill="#eaf5ef" stroke="#dfe7e3" />
+<text x="60" y="66" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="start" opacity="1">表现层  Web 单页应用（原生 ES Modules，无框架依赖）</text>
+
+  <rect x="60" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="129.375" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">发现页 / 语义搜索</text>
+
+  <rect x="208.75" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="278.125" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">物品详情与交换弹窗</text>
+
+  <rect x="357.5" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="426.875" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">发布与 AI 标签</text>
+
+  <rect x="506.25" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="575.625" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">智能匹配结果</text>
+
+  <rect x="655" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="724.375" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">交换与交换环</text>
+
+  <rect x="803.75" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="873.125" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">消息中心</text>
+
+  <rect x="952.5" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="1021.875" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">个人中心</text>
+
+  <rect x="1101.25" y="80" width="138.75" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="1170.625" y="111.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">运营看板</text>
+<line x1="650" y1="158" x2="650" y2="180" stroke="#8a9a93" stroke-width="1.8"  marker-end="url(#arrow)" />
+<rect x="40" y="180" width="1220" height="118" rx="12" fill="#eef3ff" stroke="#dfe7e3" />
+<text x="60" y="206" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="start" opacity="1">接口层  Express 5 Router</text>
+
+  <rect x="60" y="220" width="188.33333333333334" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="154.16666666666669" y="251.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">JWT 鉴权中间件</text>
+
+  <rect x="258.33333333333337" y="220" width="188.33333333333334" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="352.50000000000006" y="251.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">Zod 参数校验</text>
+
+  <rect x="456.6666666666667" y="220" width="188.33333333333334" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="550.8333333333334" y="251.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">统一错误处理</text>
+
+  <rect x="655" y="220" width="188.33333333333334" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="749.1666666666666" y="251.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">分页与响应封装</text>
+
+  <rect x="853.3333333333334" y="220" width="188.33333333333334" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="947.5" y="251.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">静态资源托管</text>
+
+  <rect x="1051.6666666666667" y="220" width="188.33333333333334" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="1145.8333333333335" y="251.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">健康检查</text>
+<line x1="650" y1="298" x2="650" y2="320" stroke="#8a9a93" stroke-width="1.8"  marker-end="url(#arrow)" />
+<rect x="40" y="320" width="1220" height="118" rx="12" fill="#fdf6e7" stroke="#dfe7e3" />
+<text x="60" y="346" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="start" opacity="1">应用服务层  用例编排</text>
+
+  <rect x="60" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="140" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">认证与社区</text>
+
+  <rect x="230" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="310" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">物品管理</text>
+
+  <rect x="400" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="480" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">交换流程</text>
+
+  <rect x="570" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="650" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">交换环事务</text>
+
+  <rect x="740" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="820" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">消息通知</text>
+
+  <rect x="910" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="990" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">评价与信用</text>
+
+  <rect x="1080" y="360" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="1160" y="391.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">运营审核</text>
+<line x1="650" y1="438" x2="650" y2="460" stroke="#8a9a93" stroke-width="1.8"  marker-end="url(#arrow)" />
+<rect x="40" y="460" width="1220" height="118" rx="12" fill="#f3ecff" stroke="#dfe7e3" />
+<text x="60" y="486" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="start" opacity="1">领域能力层  算法与规则</text>
+
+  <rect x="60" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="140" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">双向匹配打分</text>
+
+  <rect x="230" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="310" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">三方环搜索</text>
+
+  <rect x="400" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="480" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">个性化推荐</text>
+
+  <rect x="570" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="650" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">意图解析</text>
+
+  <rect x="740" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="820" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">文本向量</text>
+
+  <rect x="910" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="990" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">信用规则</text>
+
+  <rect x="1080" y="500" width="160" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="1160" y="531.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">内容合规</text>
+<line x1="650" y1="578" x2="650" y2="600" stroke="#8a9a93" stroke-width="1.8"  marker-end="url(#arrow)" />
+<rect x="40" y="600" width="1220" height="118" rx="12" fill="#f1f4f3" stroke="#dfe7e3" />
+<text x="60" y="626" font-size="14" font-weight="700" fill="#1f2d28" text-anchor="start" opacity="1">数据与基础设施</text>
+
+  <rect x="60" y="640" width="228" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="174" y="671.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">SQLite 仓储（node:sqlite）</text>
+
+  <rect x="298" y="640" width="228" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="412" y="671.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">事务与索引</text>
+
+  <rect x="536" y="640" width="228" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="650" y="671.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">演示数据种子</text>
+
+  <rect x="774" y="640" width="228" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="888" y="671.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">GitHub Actions CI</text>
+
+  <rect x="1012" y="640" width="228" height="54" rx="8" fill="#ffffff" stroke="#d8e2dd" stroke-width="1.4"  />
+  <text x="1126" y="671.32" font-size="12" font-weight="500" fill="#1f2d28" text-anchor="middle" opacity="1">Codespaces devcontainer</text>
+<text x="650" y="770" font-size="12.5" font-weight="400" fill="#5b6a64" text-anchor="middle" opacity="1">部署：单进程 Node.js 服务同时托管 REST API 与静态前端；数据落地 SQLite，可一键启动与复现。</text>
+</svg>
